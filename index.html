@@ -170,22 +170,22 @@
 
         /* ----- Видео-демо в hero ----- */
 .hero-video {
-    margin-top: 20px;
-    max-width: 360px;
+    margin-top: 28px;
+    max-width: 480px;
     border-radius: var(--radius);
     overflow: hidden;
-    /* border убран */
-    /* background убран */
+    border: 1px solid var(--border-color);
+    box-shadow: var(--shadow);
     position: relative;
+    background: transparent;
 }
 
 .hero-video-el {
     display: block;
     width: 100%;
-    height: auto;          /* высота по пропорциям видео */
-    background: var(--bg-secondary);
+    height: auto;
+    background: transparent;
 }
-        }
 
         @media (max-width: 480px) {
             .hero-video {
