@@ -169,24 +169,23 @@
         }
 
         /* ----- Видео-демо в hero ----- */
-        .hero-video {
-            margin-top: 28px;
-            max-width: 720px;
-            border-radius: var(--radius);
-            overflow: hidden;
-            border: 1px solid var(--border-color);
-            background: var(--bg-secondary);
-            box-shadow: var(--shadow);
-            position: relative;
-        }
+.hero-video {
+    margin-top: 28px;
+    max-width: 720px;      /* ограничение ширины */
+    border-radius: var(--radius);
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    background: var(--bg-secondary);
+    box-shadow: var(--shadow);
+    position: relative;
+}
 
-        .hero-video-el {
-            display: block;
-            width: 100%;
-            height: auto;
-            aspect-ratio: 16 / 9;
-            object-fit: cover;
-            background: var(--bg-secondary);
+.hero-video-el {
+    display: block;
+    width: 100%;
+    height: auto;          /* высота по пропорциям видео */
+    background: var(--bg-secondary);
+}
         }
 
         @media (max-width: 480px) {
